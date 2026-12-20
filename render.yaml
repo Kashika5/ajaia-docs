@@ -1,0 +1,12 @@
+# Render Blueprint: free web service, built from the Dockerfile.
+# NOTE: the free tier has an ephemeral disk, so SQLite data resets on redeploy/restart
+# and the seeded demo accounts + welcome doc are recreated automatically. That is fine for review.
+services:
+  - type: web
+    name: ajaia-docs
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/config
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true

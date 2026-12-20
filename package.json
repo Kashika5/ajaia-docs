@@ -1,0 +1,27 @@
+{
+  "name": "ajaia-docs",
+  "version": "1.0.0",
+  "description": "Lightweight collaborative document editor",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "mammoth": "^1.13.1",
+    "marked": "^18.4.2",
+    "multer": "^2.5.0",
+    "quill": "^2.0.3",
+    "sanitize-html": "^2.19.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "docx": "^9.18.0"
+  }
+}
