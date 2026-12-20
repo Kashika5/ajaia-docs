@@ -2,7 +2,7 @@
 
 ## Links
 
-- **Live product URL:** `<PASTE DEPLOYED URL>`
+- **Live product URL:** `[(https://ajaia-docs-t0n4.onrender.com/#/)]`
 - **Walkthrough video:** `<PASTE LOOM/YOUTUBE URL>` (also in `VIDEO_LINK.txt`)
 
 ## Review credentials
