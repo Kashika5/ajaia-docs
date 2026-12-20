@@ -3,7 +3,7 @@
 ## Links
 
 - **Live product URL:** `[(https://ajaia-docs-t0n4.onrender.com/#/)]`
-- **Walkthrough video:** `<PASTE LOOM/YOUTUBE URL>` (also in `VIDEO_LINK.txt`)
+- **Walkthrough video:** `<https://drive.google.com/file/d/1jMaCCFDyvUjcGlBh3hM9deOcChfAAgu-/view?usp=sharing>` (also in `VIDEO_LINK.txt`)
 
 ## Review credentials
 
