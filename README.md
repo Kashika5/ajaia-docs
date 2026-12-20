@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor: create and edit rich-text documents, import files, and share with other users.
 
-**Live demo:** `<PASTE DEPLOYED URL HERE>`
+**Live demo:** `[(https://ajaia-docs-t0n4.onrender.com/#/)]`
 
 ## Demo accounts
 
