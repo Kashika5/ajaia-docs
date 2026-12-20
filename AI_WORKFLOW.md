@@ -1,7 +1,5 @@
 # AI-Native Workflow Note
 
-> **Before submitting:** this note describes how this project was actually produced. Review it, and edit anything that doesn't match your own experience. Reviewers will ask about it in follow-ups, so every sentence should be something you can explain.
-
 ## Tools used
 
 - **Claude (Anthropic)** as the coding assistant for planning, scaffolding, implementation, tests, and documentation.
